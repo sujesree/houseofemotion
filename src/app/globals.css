@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Custom Font - Gallient Regular */
+@font-face {
+    font-family: 'Gallient Regular';
+    src: url('/fonts/gallient-regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Custom Font - Norelli Demo */
+@font-face {
+    font-family: 'Norelli Demo';
+    src: url('/fonts/norelli-demo.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+/* Global Styles */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbb799;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b8a583;
+}
+
+/* Utility Classes */
+@layer utilities {
+    .text-shadow {
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    .backdrop-blur-custom {
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+}
+
+/* Component Styles */
+@layer components {
+    .btn-primary {
+        @apply bg-accent-gold text-white px-6 py-3 rounded-lg font-medium hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105;
+    }
+
+    .btn-secondary {
+        @apply border-2 border-accent-gold text-accent-gold px-6 py-3 rounded-lg font-medium hover:bg-accent-gold hover:text-white transition-all duration-300;
+    }
+
+    .section-padding {
+        @apply px-4 sm:px-6 lg:px-8 py-16 lg:py-24;
+    }
+
+    .container-custom {
+        @apply max-w-7xl mx-auto;
+    }
+}
